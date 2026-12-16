@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Carvalho — IA, livros e ferramentas para Portugal</title>
+<meta name="description" content="Todos os trabalhos de Pedro Carvalho num só lugar: kits de IA para negócios e alojamento local, livros na Amazon, ferramentas grátis e o site Day in Portugal.">
+<meta name="author" content="Pedro Carvalho">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="canonical" href="https://dayinportugal-coder.github.io/pedro-carvalho/">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Pedro Carvalho — IA, livros e ferramentas para Portugal">
+<meta property="og:description" content="Kits de IA, livros na Amazon, ferramentas grátis e o site Day in Portugal, tudo num só lugar.">
+<meta property="og:url" content="https://dayinportugal-coder.github.io/pedro-carvalho/">
+<meta property="og:site_name" content="Pedro Carvalho">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@_peterk">
+<meta name="twitter:creator" content="@_peterk">
+<meta name="twitter:title" content="Pedro Carvalho — IA, livros e ferramentas para Portugal">
+<meta name="twitter:description" content="Kits de IA, livros na Amazon, ferramentas grátis e o site Day in Portugal, tudo num só lugar.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f3d3e'/><text x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23f4c95d' text-anchor='middle'>PC</text></svg>">
+<style>
+:root{--bg:#f6f3ec;--card:#ffffff;--ink:#1d2424;--muted:#5c6767;--brand:#0f3d3e;--brand2:#17615f;--accent:#e0a526;--line:#e4dfd3}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.45}
+.wrap{max-width:560px;margin:0 auto;padding:28px 16px 48px}
+header{text-align:center;margin-bottom:24px}
+.avatar{width:88px;height:88px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(145deg,var(--brand),var(--brand2));color:#f4c95d;display:flex;align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;font-size:34px;font-weight:700;box-shadow:0 6px 18px rgba(15,61,62,.25)}
+h1{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
+.tag{margin:0;color:var(--muted);font-size:16px}
+.social{display:flex;gap:10px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.social a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--brand);text-decoration:none;font-weight:600;font-size:14px}
+section{margin-top:28px}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--brand);margin:0 0 10px 4px}
+.btn{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 10px;text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.04);transition:transform .12s ease,box-shadow .12s ease}
+.btn:hover,.btn:focus-visible{transform:translateY(-1px);box-shadow:0 6px 16px rgba(15,61,62,.12);outline:none}
+.btn .ico{flex:0 0 40px;height:40px;border-radius:10px;background:#eef4f2;display:flex;align-items:center;justify-content:center;font-size:20px}
+.btn .txt{flex:1;min-width:0}
+.btn .t{display:block;font-weight:650;font-size:16px}
+.btn .d{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.btn .arr{color:var(--brand2);font-size:20px;flex:0 0 auto}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary .d{color:#cfe0de}
+.btn.primary .ico{background:rgba(255,255,255,.12)}
+.btn.primary .arr{color:#f4c95d}
+.stores{display:flex;gap:6px;flex:0 0 auto}
+.stores a,.chip{font-size:12.5px;font-weight:700;padding:6px 9px;border-radius:8px;background:#f1ede3;color:var(--brand);text-decoration:none;border:1px solid var(--line)}
+.book{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px}
+.book .txt{flex:1;min-width:0}
+.book .t{display:block;font-weight:650;font-size:15px}
+.book .d{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.free{display:inline-block;font-size:11px;font-weight:700;background:#e6f4ea;color:#1e6b3a;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+footer{margin-top:36px;text-align:center;color:var(--muted);font-size:13px}
+footer a{color:var(--brand)}
+@media (prefers-color-scheme:dark){
+:root{--bg:#111817;--card:#1a2423;--ink:#eef2f1;--muted:#a3b0ae;--line:#2a3836;--brand2:#5fb3af}
+h2{color:#8fd0cc}
+.social a{background:var(--card);color:#8fd0cc}
+.btn .ico{background:#22302e}
+.btn.primary{background:#1d5452;border-color:#1d5452}
+.stores a,.chip{background:#22302e;color:#cfe0de}
+.free{background:#1d3a28;color:#8fd6a6}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+  <div class="avatar" aria-hidden="true">PC</div>
+  <h1>Pedro Carvalho</h1>
+  <p class="tag">IA prática, produtividade e Portugal — kits, livros e ferramentas grátis</p>
+  <div class="social">
+    <a href="https://x.com/_peterk" rel="noopener">𝕏 @_peterk</a>
+    <a href="https://dayinportugal.com" rel="noopener">🌐 dayinportugal.com</a>
+  </div>
+</header>
+
+<section aria-labelledby="produtos">
+  <h2 id="produtos">Produtos</h2>
+  <a class="btn primary" href="https://netmend.gumroad.com" rel="noopener"><span class="ico">🛍️</span><span class="txt"><span class="t">Loja Day in Portugal na Gumroad</span><span class="d">Todos os kits, cursos e packs de azulejos</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/zcpzob" rel="noopener"><span class="ico">🤖</span><span class="txt"><span class="t">Kit de IA para Pequenos Negócios em Portugal</span><span class="d">Prompts e modelos prontos a usar</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/jvwazh" rel="noopener"><span class="ico">🏠</span><span class="txt"><span class="t">Kit de IA para Alojamento Local</span><span class="d">Anúncios, mensagens a hóspedes e avaliações</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/ftjym" rel="noopener"><span class="ico">📦</span><span class="txt"><span class="t">Pack Kit de IA: Pequenos Negócios + Alojamento Local</span><span class="d">Os dois kits juntos</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/otitfd" rel="noopener"><span class="ico">🔑</span><span class="txt"><span class="t">Kit de IA para Consultores Imobiliários</span><span class="d">Anúncios, contactos e seguimento de clientes</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/ia-alojamento-local" rel="noopener"><span class="ico">🎬</span><span class="txt"><span class="t">Curso: IA no teu alojamento local</span><span class="d">Curso em vídeo em português de Portugal</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/goumsv" rel="noopener"><span class="ico">📖</span><span class="txt"><span class="t">LivroAL: livro de informações do alojamento local</span><span class="d">Em 4 línguas: PT · EN · ES · FR</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/kjeqke" rel="noopener"><span class="ico">📊</span><span class="txt"><span class="t">Excel para agências: relatórios multicanal</span><span class="d">Google Ads, Meta Ads, GA4 e Shopify</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/pgcqi" rel="noopener"><span class="ico">🛂</span><span class="txt"><span class="t">Visa Kit D7 e D8 — Portugal 2026</span><span class="d">Checklists e modelos com fontes oficiais (EN)</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/dbsvus" rel="noopener"><span class="ico">💼</span><span class="txt"><span class="t">Como usar o Grok Bot no Fiverr e no Gumroad</span><span class="d">Guia não oficial</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/tcbsm" rel="noopener"><span class="ico">✨</span><span class="txt"><span class="t">10 Prompts de IA para o Teu Negócio <span class="free">Grátis</span></span><span class="d">Para experimentar antes de comprar</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://netmend.gumroad.com/l/lisbon-azulejo-digital-paper" rel="noopener"><span class="ico">🟦</span><span class="txt"><span class="t">Papéis digitais de azulejos</span><span class="d">Lisboa, Porto, Art Nouveau e estrela mourisca — ver a loja</span></span><span class="arr">›</span></a>
+</section>
+
+<section aria-labelledby="livros">
+  <h2 id="livros">Livros na Amazon</h2>
+  <a class="btn primary" href="https://www.amazon.com/stores/author/B0HKFW3Y9V" rel="noopener"><span class="ico">📚</span><span class="txt"><span class="t">Página de autor na Amazon</span><span class="d">Todos os livros de Pedro Carvalho</span></span><span class="arr">›</span></a>
+
+  <div class="book"><span class="txt"><span class="t">IA para Negócios em Portugal</span><span class="d">150 prompts prontos · Kindle e capa mole</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HPD18MLG" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HPD18MLG" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">IA para Alojamento Local</span><span class="d">Guia prático para anfitriões · Kindle</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HPGLY1M2" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HPGLY1M2" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Porto and the North of Portugal</span><span class="d">The Short, Honest Guide · Kindle</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HPC18PBL" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HPC18PBL" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Porto on Foot</span><span class="d">8 rotas a pé ilustradas · Kindle e capa mole</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HR1K2N7K" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HR1K2N7K" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Lisbon on Foot</span><span class="d">9 rotas a pé ilustradas · Kindle e capa mole</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HRM72744" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HRM72744" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Português e Inglês para Pequenos Exploradores</span><span class="d">Atividades bilingues, 4–8 anos</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HPGD952C" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HPGD952C" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Find It in Portuguese</span><span class="d">Sopa de letras em letra grande</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HQ157H7W" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HQ157H7W" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Azulejo Patterns of Portugal</span><span class="d">Livro de colorir para adultos</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HPGMNTKY" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HPGMNTKY" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">A Portuguese Christmas in Azulejos</span><span class="d">Livro de colorir de Natal</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HQ12JW1W" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HQ12JW1W" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Large Print Christmas Coloring Book</span><span class="d">Letra grande, com toque português</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HQX6BJZ2" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HQX6BJZ2" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">I Brought You These: Love Poems</span><span class="d">Poesia · Kindle e capa mole</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HSB5NKCN" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HSB5NKCN" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">A Quiet Book for My Mother</span><span class="d">Poesia · Kindle</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HL59RK3V" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HL59RK3V" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Pip and the Christmas Star</span><span class="d">História infantil · versão bilingue PT-EN disponível</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HV1XZPSQ" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HV1XZPSQ" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Christmas Jokes for Kids</span><span class="d">120 anedotas · Kindle e capa mole</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HTN8CVF7" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HTN8CVF7" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Christmas Coloring Book for Kids Ages 4-8</span><span class="d">25 desenhos</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HV217SDC" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HV217SDC" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Cozy Christmas Coloring Book</span><span class="d">25 cenas hygge</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HV1YCK63" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HV1YCK63" rel="noopener">.es</a></span></div>
+  <div class="book"><span class="txt"><span class="t">Christmas Word Search Large Print</span><span class="d">50 sopas de letras</span></span><span class="stores"><a href="https://www.amazon.com/dp/B0HVXNRRCG" rel="noopener">.com</a><a href="https://www.amazon.es/dp/B0HVXNRRCG" rel="noopener">.es</a></span></div>
+</section>
+
+<section aria-labelledby="ferramentas">
+  <h2 id="ferramentas">Ferramentas grátis</h2>
+  <a class="btn" href="https://dayinportugal-coder.github.io/subscription-audit/" rel="noopener"><span class="ico">🧾</span><span class="txt"><span class="t">Auditoria de subscrições</span><span class="d">Folha e app offline para rever as tuas subscrições</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://dayinportugal-coder.github.io/prazos-independente/" rel="noopener"><span class="ico">🗓️</span><span class="txt"><span class="t">Prazos do trabalhador independente 2026</span><span class="d">IRS, Segurança Social e IVA dos recibos verdes</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://dayinportugal-coder.github.io/anfitriao-ia/" rel="noopener"><span class="ico">🏡</span><span class="txt"><span class="t">Anfitrião IA</span><span class="d">Checklist das obrigações do alojamento local e guia da casa</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://dayinportugal-coder.github.io/amigo-secreto/" rel="noopener"><span class="ico">🎁</span><span class="txt"><span class="t">Amigo Secreto</span><span class="d">Sorteio privado, sem registo e sem anúncios</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://dayinportugal-coder.github.io/passatempos/" rel="noopener"><span class="ico">🧩</span><span class="txt"><span class="t">Passatempos PT</span><span class="d">Palavras cruzadas, sopa de letras e sudoku</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://dayinportugal-coder.github.io/tilejo/" rel="noopener"><span class="ico">🔷</span><span class="txt"><span class="t">Tilejo</span><span class="d">Puzzle de azulejos grátis, joga offline</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://dayinportugal-coder.github.io/top-40-data-broker-opt-outs/" rel="noopener"><span class="ico">🛡️</span><span class="txt"><span class="t">Top 40 data-broker opt-outs</span><span class="d">Lista para removeres os teus dados (EN)</span></span><span class="arr">›</span></a>
+</section>
+
+<section aria-labelledby="site">
+  <h2 id="site">Site e serviços</h2>
+  <a class="btn primary" href="https://dayinportugal.com" rel="noopener"><span class="ico">🇵🇹</span><span class="txt"><span class="t">Day in Portugal</span><span class="d">O que reservar e onde ficar no Porto e no Norte</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://dayinportugal-coder.github.io/netmend/" rel="noopener"><span class="ico">🗂️</span><span class="txt"><span class="t">Netmend</span><span class="d">Trabalho de back-office para pequenos negócios, em 48 h</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://dayinportugal-coder.github.io/agency-reporting/" rel="noopener"><span class="ico">📈</span><span class="txt"><span class="t">Relatórios automáticos para agências</span><span class="d">Dashboards de clientes a preço fixo</span></span><span class="arr">›</span></a>
+  <a class="btn" href="https://x.com/_peterk" rel="noopener"><span class="ico">𝕏</span><span class="txt"><span class="t">Segue-me no X</span><span class="d">@_peterk</span></span><span class="arr">›</span></a>
+</section>
+
+<footer>© 2026 Pedro Carvalho · <a href="https://dayinportugal.com" rel="noopener">dayinportugal.com</a></footer>
+</main>
+</body>
+</html>
